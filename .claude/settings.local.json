@@ -6,7 +6,10 @@
       "Bash(npm install *)",
       "Bash(npx vite *)",
       "Bash(curl -s http://localhost:3000)",
-      "Bash(git init *)"
+      "Bash(git init *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git branch *)",
+      "Bash(git remote *)"
     ]
   }
 }
